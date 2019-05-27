@@ -11,3 +11,4 @@ Bootstrap
 Mysql
 Dbunit
 Selenium
+Maven
